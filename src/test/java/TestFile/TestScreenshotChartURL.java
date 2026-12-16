@@ -85,6 +85,7 @@ public class TestScreenshotChartURL {
     private void takeChartScreenshots(List<String> symbols, String screenshotFolder)
             throws Exception {
         for (String symbol : symbols) {
+            System.out.println("Process symbol: " + symbol);
             driver.get(Constant.BASE_STOCK_CHART_URL + symbol);
             Thread.sleep(2000);
 
