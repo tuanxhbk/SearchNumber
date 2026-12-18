@@ -30,7 +30,7 @@ public class TestScreenshotChartLogin {
         WebDriverManager.firefoxdriver().setup();
 
         FirefoxOptions options = new FirefoxOptions();
-        options.setHeadless(true);
+        options.addArguments("-headless");
         driver = new FirefoxDriver(options);
         driver.manage().window().maximize();
     }
